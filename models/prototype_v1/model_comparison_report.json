@@ -1,0 +1,214 @@
+{
+  "dataset": "ClevaSkin prototype v1",
+  "train_rows": 6356,
+  "test_rows": 1599,
+  "train_products": 798,
+  "test_products": 200,
+  "target": "label",
+  "classes": [
+    "caution",
+    "suitable_under_available_evidence"
+  ],
+  "positive_class_for_roc_auc": "caution",
+  "selection_metric": "macro_f1",
+  "best_model": "random_forest",
+  "models": [
+    {
+      "model": "logistic_regression",
+      "accuracy": 0.8930581613508443,
+      "precision_macro": 0.8475609756097561,
+      "recall_macro": 0.9145287034937908,
+      "f1_macro": 0.8702837562105621,
+      "roc_auc_caution": 0.02544774427567445,
+      "classification_report": {
+        "caution": {
+          "precision": 0.7110694183864915,
+          "recall": 0.9570707070707071,
+          "f1-score": 0.8159311087190527,
+          "support": 396.0
+        },
+        "suitable_under_available_evidence": {
+          "precision": 0.9840525328330206,
+          "recall": 0.8719866999168745,
+          "f1-score": 0.9246364037020715,
+          "support": 1203.0
+        },
+        "accuracy": 0.8930581613508443,
+        "macro avg": {
+          "precision": 0.8475609756097561,
+          "recall": 0.9145287034937908,
+          "f1-score": 0.8702837562105621,
+          "support": 1599.0
+        },
+        "weighted avg": {
+          "precision": 0.9164469585235613,
+          "recall": 0.8930581613508443,
+          "f1-score": 0.8977150173272901,
+          "support": 1599.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          379,
+          17
+        ],
+        [
+          154,
+          1049
+        ]
+      ],
+      "class_order_for_confusion_matrix": [
+        "caution",
+        "suitable_under_available_evidence"
+      ]
+    },
+    {
+      "model": "random_forest",
+      "accuracy": 0.9687304565353346,
+      "precision_macro": 0.9443869193869194,
+      "recall_macro": 0.978371621451422,
+      "f1_macro": 0.9596358899794014,
+      "roc_auc_caution": 0.006421236471111783,
+      "classification_report": {
+        "caution": {
+          "precision": 0.8896396396396397,
+          "recall": 0.9974747474747475,
+          "f1-score": 0.9404761904761905,
+          "support": 396.0
+        },
+        "suitable_under_available_evidence": {
+          "precision": 0.9991341991341991,
+          "recall": 0.9592684954280964,
+          "f1-score": 0.9787955894826124,
+          "support": 1203.0
+        },
+        "accuracy": 0.9687304565353346,
+        "macro avg": {
+          "precision": 0.9443869193869194,
+          "recall": 0.978371621451422,
+          "f1-score": 0.9596358899794014,
+          "support": 1599.0
+        },
+        "weighted avg": {
+          "precision": 0.9720173476271037,
+          "recall": 0.9687304565353346,
+          "f1-score": 0.9693056069894649,
+          "support": 1599.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          395,
+          1
+        ],
+        [
+          49,
+          1154
+        ]
+      ],
+      "class_order_for_confusion_matrix": [
+        "caution",
+        "suitable_under_available_evidence"
+      ]
+    },
+    {
+      "model": "mlp_neural_network",
+      "accuracy": 0.9606003752345216,
+      "precision_macro": 0.9436394142769982,
+      "recall_macro": 0.9517934960578351,
+      "f1_macro": 0.9476197037726479,
+      "roc_auc_caution": 0.007479197628823563,
+      "classification_report": {
+        "caution": {
+          "precision": 0.9090909090909091,
+          "recall": 0.9343434343434344,
+          "f1-score": 0.9215442092154421,
+          "support": 396.0
+        },
+        "suitable_under_available_evidence": {
+          "precision": 0.9781879194630873,
+          "recall": 0.969243557772236,
+          "f1-score": 0.9736951983298539,
+          "support": 1203.0
+        },
+        "accuracy": 0.9606003752345216,
+        "macro avg": {
+          "precision": 0.9436394142769982,
+          "recall": 0.9517934960578351,
+          "f1-score": 0.9476197037726479,
+          "support": 1599.0
+        },
+        "weighted avg": {
+          "precision": 0.9610757142677261,
+          "recall": 0.9606003752345216,
+          "f1-score": 0.9607797563728138,
+          "support": 1599.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          370,
+          26
+        ],
+        [
+          37,
+          1166
+        ]
+      ],
+      "class_order_for_confusion_matrix": [
+        "caution",
+        "suitable_under_available_evidence"
+      ]
+    },
+    {
+      "model": "xgboost",
+      "accuracy": 0.967479674796748,
+      "precision_macro": 0.9461505560307956,
+      "recall_macro": 0.9707643769364468,
+      "f1_macro": 0.9575617882560461,
+      "roc_auc_caution": 0.003270443420069354,
+      "classification_report": {
+        "caution": {
+          "precision": 0.9,
+          "recall": 0.9772727272727273,
+          "f1-score": 0.937046004842615,
+          "support": 396.0
+        },
+        "suitable_under_available_evidence": {
+          "precision": 0.9923011120615911,
+          "recall": 0.9642560266001663,
+          "f1-score": 0.9780775716694773,
+          "support": 1203.0
+        },
+        "accuracy": 0.967479674796748,
+        "macro avg": {
+          "precision": 0.9461505560307956,
+          "recall": 0.9707643769364468,
+          "f1-score": 0.9575617882560461,
+          "support": 1599.0
+        },
+        "weighted avg": {
+          "precision": 0.9694423000688518,
+          "recall": 0.967479674796748,
+          "f1-score": 0.9679159078399355,
+          "support": 1599.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          387,
+          9
+        ],
+        [
+          43,
+          1160
+        ]
+      ],
+      "class_order_for_confusion_matrix": [
+        "caution",
+        "suitable_under_available_evidence"
+      ]
+    }
+  ],
+  "important_limitation": "Labels are rule-generated from the supplied ingredient matrix. Evaluation measures how well models reproduce those prototype rules, not clinical safety or real-world product outcomes. Test products are held out by product ID, but labels and features share rule-derived evidence."
+}

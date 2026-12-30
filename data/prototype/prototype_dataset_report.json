@@ -1,0 +1,32 @@
+{
+  "source_archive": "user uploaded processed.zip",
+  "products_in_source": 18721,
+  "selected_products": 1000,
+  "profile_count": 8,
+  "product_profile_rows": 8000,
+  "label_counts": {
+    "suitable_under_available_evidence": 6103,
+    "caution": 1852,
+    "insufficient_evidence": 45
+  },
+  "trainable_rows": 7955,
+  "train_rows": 6356,
+  "test_rows": 1599,
+  "train_products": 798,
+  "test_products": 200,
+  "product_selection": "Face skincare categories only; required >=3 ingredient records and >=50% ingredient occurrence match; category-stratified selection, prioritising higher coverage.",
+  "label_rules": {
+    "caution": "At least one matched ingredient has an explicit relevant avoid term, high irritancy for high-sensitivity profiles, or comedogenic rating >=4 for acne/blackhead profiles.",
+    "suitable_under_available_evidence": "Ingredient coverage >=65%, at least one matched ingredient explicitly lists the profile skin type or concern, and no caution signal detected.",
+    "insufficient_evidence": "Neither condition above is met. Excluded from the two-class ML train/test files."
+  },
+  "limitations": [
+    "Labels are rule-generated from the supplied ingredient matrix, not dermatologist-validated outcomes.",
+    "Blank ingredient flags mean unknown, not false.",
+    "Allergy-specific not_suitable labels were not generated because profiles contain no verified personal allergen declarations.",
+    "The model will learn these prototype rules; it will not establish clinical safety.",
+    "Ingredient match coverage is incomplete; the product selection favours products with >=50% matched ingredient occurrences."
+  ],
+  "split_method": "80/20 product-group holdout; all profiles for a product stay in the same split.",
+  "random_seed": 42
+}

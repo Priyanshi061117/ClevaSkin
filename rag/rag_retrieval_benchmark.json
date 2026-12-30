@@ -1,0 +1,18 @@
+[
+ {"query":"What are the skincare considerations for acne-prone skin?","relevant_sources":["conditions/20-acne-prone-skin.md","conditions/01-acne.md"]},
+ {"query":"What skincare considerations are important for rosacea?","relevant_sources":["conditions/02-rosacea.md"]},
+ {"query":"What information is available about moisturizing dry skin?","relevant_sources":["conditions/03-dry-skin.md","general/03-moisturizing-basics.md"]},
+ {"query":"What skincare guidance is available for eczema?","relevant_sources":["conditions/10-eczema-atopic-dermatitis.md"]},
+ {"query":"What skincare guidance is available for sensitive skin?","relevant_sources":["conditions/06-sensitive-skin.md","general/08-sensitive-skin-general-care.md"]},
+ {"query":"What skincare precautions should someone take when introducing retinoids?","relevant_sources":["interactions/32-niacinamide-and-retinoids.md","interactions/37-multiple-new-actives.md","ingredients/0181-retinol.md"]},
+ {"query":"How should exfoliating acids be used with sensitive skin?","relevant_sources":["interactions/29-glycolic-acid-and-sensitive-skin.md","interactions/30-pha-and-other-exfoliants.md","interactions/31-vitamin-c-and-exfoliating-acids.md"]},
+ {"query":"What is salicylic acid used for in skincare and what precautions apply?","relevant_sources":["ingredients/0199-salicylic-acid.md","conditions/01-acne.md"]},
+ {"query":"What are skincare benefits and precautions of azelaic acid?","relevant_sources":["ingredients/0035-azelaic-acid.md"]},
+ {"query":"What is the role of ceramides in supporting the skin barrier?","relevant_sources":["ingredients/0059-ceramides.md","conditions/11-impaired-skin-barrier.md"]},
+ {"query":"What are the basics of a simple skincare routine?","relevant_sources":["general/01-basic-skincare-routine.md","general/18-skincare-routine-minimalism.md"]},
+ {"query":"How should a new skincare product be introduced gradually?","relevant_sources":["general/06-introducing-new-products.md","interactions/40-patch-testing-new-skincare.md"]},
+ {"query":"What precautions are relevant when combining several active ingredients?","relevant_sources":["interactions/37-multiple-new-actives.md"]},
+ {"query":"What skincare advice is relevant to impaired skin barrier?","relevant_sources":["conditions/11-impaired-skin-barrier.md"]},
+ {"query":"How should sunscreen be layered with moisturizer?","relevant_sources":["interactions/35-sunscreen-and-moisturizer-layering.md","general/04-sunscreen-basics.md"]},
+ {"query":"What guidance is available about fragrance and sensitive skin?","relevant_sources":["general/11-fragrance-and-skincare.md","interactions/34-aloe-and-fragrance.md"]}
+]

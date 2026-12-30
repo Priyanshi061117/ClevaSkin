@@ -1,0 +1,13 @@
+{
+  "product_id": "CP0527",
+  "product_name": "Ambre Solaire Ultra-Hydrating Protection Lotion SPF 50+",
+  "profile_id": "P05",
+  "actual_label": "suitable_under_available_evidence",
+  "predicted_label": "suitable_under_available_evidence",
+  "class_probabilities": {
+    "caution": 0.05868799635614952,
+    "suitable_under_available_evidence": 0.9413120036438505
+  },
+  "shap_explained_class": "suitable_under_available_evidence",
+  "note": "SHAP values describe how model features influenced this model output. They do not establish clinical safety or dermatological effectiveness."
+}

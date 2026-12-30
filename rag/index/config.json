@@ -1,0 +1,9 @@
+{
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "vector_dimension": 384,
+  "chunk_size_words": 700,
+  "overlap_words": 120,
+  "chunk_count": 19036,
+  "document_count": 19036,
+  "similarity": "cosine (normalized vectors + inner product)"
+}

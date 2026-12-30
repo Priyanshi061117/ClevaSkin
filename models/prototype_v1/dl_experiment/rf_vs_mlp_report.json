@@ -1,0 +1,137 @@
+{
+  "experiment": "RF vs MLP",
+  "dataset": "ClevaSkin prototype v1",
+  "train_rows": 6356,
+  "test_rows": 1599,
+  "train_products": 798,
+  "test_products": 200,
+  "features": [
+    "product_type",
+    "profile_id",
+    "skin_type",
+    "concern",
+    "sensitivity",
+    "ingredient_coverage",
+    "matched_ingredient_count",
+    "unmatched_ingredient_count",
+    "positive_skin_type_ingredient_count",
+    "positive_concern_ingredient_count",
+    "documented_avoid_signal_count",
+    "irritancy_signal_count",
+    "max_comedogenic_rating",
+    "fragrance_ingredient_count",
+    "fungal_acne_flagged_ingredient_count"
+  ],
+  "target": "label",
+  "positive_class_for_auc": "caution",
+  "selection_metric": "macro_f1",
+  "best_model_by_macro_f1": "random_forest",
+  "models": [
+    {
+      "model": "random_forest",
+      "accuracy": 0.9687304565353346,
+      "precision_macro": 0.9443869193869194,
+      "recall_macro": 0.978371621451422,
+      "f1_macro": 0.9596358899794014,
+      "caution_precision": 0.8896396396396397,
+      "caution_recall": 0.9974747474747475,
+      "caution_f1": 0.9404761904761905,
+      "roc_auc_caution": 0.9935787635288882,
+      "classification_report": {
+        "caution": {
+          "precision": 0.8896396396396397,
+          "recall": 0.9974747474747475,
+          "f1-score": 0.9404761904761905,
+          "support": 396.0
+        },
+        "suitable_under_available_evidence": {
+          "precision": 0.9991341991341991,
+          "recall": 0.9592684954280964,
+          "f1-score": 0.9787955894826124,
+          "support": 1203.0
+        },
+        "accuracy": 0.9687304565353346,
+        "macro avg": {
+          "precision": 0.9443869193869194,
+          "recall": 0.978371621451422,
+          "f1-score": 0.9596358899794014,
+          "support": 1599.0
+        },
+        "weighted avg": {
+          "precision": 0.9720173476271037,
+          "recall": 0.9687304565353346,
+          "f1-score": 0.9693056069894649,
+          "support": 1599.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          395,
+          1
+        ],
+        [
+          49,
+          1154
+        ]
+      ],
+      "class_order": [
+        "caution",
+        "suitable_under_available_evidence"
+      ]
+    },
+    {
+      "model": "mlp_neural_network",
+      "accuracy": 0.9612257661038149,
+      "precision_macro": 0.9435660218671152,
+      "recall_macro": 0.9539031209854153,
+      "f1_macro": 0.9485785953177257,
+      "caution_precision": 0.9073170731707317,
+      "caution_recall": 0.9393939393939394,
+      "caution_f1": 0.9230769230769231,
+      "roc_auc_caution": 0.9929007447710689,
+      "classification_report": {
+        "caution": {
+          "precision": 0.9073170731707317,
+          "recall": 0.9393939393939394,
+          "f1-score": 0.9230769230769231,
+          "support": 396.0
+        },
+        "suitable_under_available_evidence": {
+          "precision": 0.9798149705634988,
+          "recall": 0.9684123025768911,
+          "f1-score": 0.9740802675585284,
+          "support": 1203.0
+        },
+        "accuracy": 0.9612257661038149,
+        "macro avg": {
+          "precision": 0.9435660218671152,
+          "recall": 0.9539031209854153,
+          "f1-score": 0.9485785953177257,
+          "support": 1599.0
+        },
+        "weighted avg": {
+          "precision": 0.9618605194268285,
+          "recall": 0.9612257661038149,
+          "f1-score": 0.9614490452854104,
+          "support": 1599.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          372,
+          24
+        ],
+        [
+          38,
+          1165
+        ]
+      ],
+      "class_order": [
+        "caution",
+        "suitable_under_available_evidence"
+      ]
+    }
+  ],
+  "limitations": "Labels are rule-generated and not clinically validated. This measures reproduction of prototype rules, not clinical safety or real-world outcomes. Test products were held out by product ID.",
+  "mlp_note": "MLP used weighted-bootstrap sampling to address class imbalance; RF used class_weight=balanced."
+}

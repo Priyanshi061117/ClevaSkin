@@ -1,0 +1,49 @@
+# RAG training datasets
+rag/minilm_training_pairs*.jsonl
+
+# RAG pair inspection artifacts
+rag/pair_samples_review.txt
+rag/pair_inspection_report.json
+
+# RAG fine-tuned embedding models
+rag/finetuned_minilm/
+rag/finetuned_minilm_v2/
+
+# RAG training checkpoints
+rag/finetuned_minilm_checkpoints/
+rag/finetuned_minilm_v2_checkpoints/
+
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Frontend dependencies and caches
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+# Large RAG knowledge base
+knowledge_base/
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# ZIP archives
+*.zip
+
+# Large knowledge base
+knowledge_base/
+
+# Backup source files
+*_backup.py

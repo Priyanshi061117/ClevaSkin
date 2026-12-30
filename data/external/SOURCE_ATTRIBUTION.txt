@@ -1,0 +1,4 @@
+1) bsyilmaz/skincare-ingredients-dataset, MIT License. Source: https://github.com/bsyilmaz/skincare-ingredients-dataset
+2) Indian Skincare Ingredient Flags, CureSkin Indian Skincare Decoder (2026), CC BY 4.0. Source: https://cureskin.com/indianskincaredecoder/dataset
+3) ClevaSkin ingredients_cleaned.csv: user-provided dataset.
+Note: Source records are educational references, not product-level clinical safety determinations. Blank values mean unknown/not supplied.

@@ -1,0 +1,28 @@
+{
+  "validation": "PASS",
+  "products_checked": 1000,
+  "profiles_per_product": 8,
+  "product_profile_rows_checked": 8000,
+  "features_checked_per_row": 15,
+  "total_feature_comparisons": 120000,
+  "total_mismatches": 0,
+  "mismatches_by_feature": {
+    "product_type": 0,
+    "profile_id": 0,
+    "skin_type": 0,
+    "concern": 0,
+    "sensitivity": 0,
+    "ingredient_coverage": 0,
+    "matched_ingredient_count": 0,
+    "unmatched_ingredient_count": 0,
+    "positive_skin_type_ingredient_count": 0,
+    "positive_concern_ingredient_count": 0,
+    "documented_avoid_signal_count": 0,
+    "irritancy_signal_count": 0,
+    "max_comedogenic_rating": 0,
+    "fragrance_ingredient_count": 0,
+    "fungal_acne_flagged_ingredient_count": 0
+  },
+  "matching_method": "Original product_ingredient_match_audit.csv for known catalogue products, canonical ingredient matrix for feature flags, and conservative unique-alias fallback for products absent from audit.",
+  "note": "This validates feature reconstruction against the saved prototype v1 dataset. It does not establish clinical validity or validate the binary model as a medical safety assessment."
+}
