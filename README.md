@@ -57,6 +57,4 @@ The reported classification performance is based on the project's held-out evalu
 
 ClevaSkin is developed as an academic project. It is intended for informational and educational purposes only. It does not diagnose, treat, cure, or prevent any medical condition. 
 
-Developed as an academic machine learning and full-stack application project.
 
-**GitHub:** [Priyanshi061117](https://github.com/Priyanshi061117)
